@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bannerfall — Tactics of the Ember Vale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-icon">⚑</span>
+      <div>
+        <h1>BANNERFALL</h1>
+        <p>Tactics of the Ember Vale</p>
+      </div>
+    </div>
+    <div id="mission-tabs"></div>
+    <div id="top-actions">
+      <button id="btn-threat" class="chip" title="Show enemy threat range (T)">Threat</button>
+      <button id="btn-help" class="chip" title="How to play (H)">Help</button>
+      <button id="btn-mute" class="chip" title="Mute (M)">Sound</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="888" height="666"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="overlay" class="hidden"></div>
+    </section>
+
+    <aside id="panel">
+      <div id="objective"></div>
+      <div id="turn-order-wrap">
+        <h2>Turn Order <span id="round-label"></span></h2>
+        <div id="turn-order"></div>
+      </div>
+      <div id="unit-card"></div>
+      <div id="forecast" class="hidden"></div>
+      <div id="actions">
+        <button id="btn-wait" class="action">Wait <kbd>E</kbd></button>
+        <button id="btn-undo" class="action hidden">Undo Move <kbd>U</kbd></button>
+        <button id="btn-restart" class="action">Restart</button>
+      </div>
+      <div id="log-wrap">
+        <h2>Battle Log</h2>
+        <div id="log"></div>
+      </div>
+      <p id="hint">Click a blue tile to move · red ring to strike · arrows + Enter work too</p>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
